@@ -135,3 +135,5 @@ On load, portfix asks GitHub for the latest release. If it is newer than the one
 ## Licence
 
 MIT.
+
+<a href="https://ko-fi.com/voetre"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=ko-fi&logoColor=white" alt="Support on Ko-fi" height="20"></a>
